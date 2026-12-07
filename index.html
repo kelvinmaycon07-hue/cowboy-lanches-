@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cowboy Lanches - O Sabor do Velho Oeste</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fontes e Ícones -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Banner -->
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1><i class="fa-solid fa-hat-cowboy logo-icon"></i> Cowboy Lanches</h1>
+            <p class="subtitle">O sabor bruto do Velho Oeste na sua mesa!</p>
+            <div class="status-badge open"><i class="fa-solid fa-clock"></i> Aberto para Pedidos</div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        
+        <!-- CARDÁPIO -->
+        <section class="menu-section">
+            <h2><i class="fa-solid fa-utensils"></i> Nosso Cardápio</h2>
+            <div class="menu-grid">
+                
+                <!-- Hamburguer 1 -->
+                <div class="menu-item" data-id="1" data-name="X-Faroeste" data-price="26.00">
+                    <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=500&auto=format&fit=crop');"></div>
+                    <div class="item-details">
+                        <h3>X-Faroeste</h3>
+                        <p class="ingredients">Pão brioche, hambúrguer de costela 150g, muito queijo cheddar, bacon crocante, cebola caramelizada e maionese da casa.</p>
+                        <div class="price-row">
+                            <span class="price">R$ 26,00</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(1, 'X-Faroeste', 26.00)"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hamburguer 2 -->
+                <div class="menu-item" data-id="2" data-name="Cowboy Duplo" data-price="34.00">
+                    <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=500&auto=format&fit=crop');"></div>
+                    <div class="item-details">
+                        <h3>Cowboy Duplo</h3>
+                        <p class="ingredients">Dois hambúrgueres bovinos de 120g, duplo queijo prato, fatias de bacon, picles, alface, tomate e molho barbecue rústico.</p>
+                        <div class="price-row">
+                            <span class="price">R$ 34,00</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(2, 'Cowboy Duplo', 34.00)"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hamburguer 3 -->
+                <div class="menu-item" data-id="3" data-name="Cangaceiro Picante" data-price="29.00">
+                    <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=500&auto=format&fit=crop');"></div>
+                    <div class="item-details">
+                        <h3>Cangaceiro Picante</h3>
+                        <p class="ingredients">Pão australiano, hambúrguer de fraldinha 150g, queijo coalho grelhado, geleia de pimenta, bacon e cebola roxa.</p>
+                        <div class="price-row">
+                            <span class="price">R$ 29,00</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(3, 'Cangaceiro Picante', 29.00)"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hamburguer 4 -->
+                <div class="menu-item" data-id="4" data-name="X-Sheriff" data-price="31.00">
+                    <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1586190848861-99aa4a171e90?q=80&w=500&auto=format&fit=crop');"></div>
+                    <div class="item-details">
+                        <h3>X-Sheriff (O Chefe)</h3>
+                        <p class="ingredients">Hambúrguer blend especial 150g, queijo cheddar derretido, anéis de cebola empanados (onion rings), bacon e molho especial.</p>
+                        <div class="price-row">
+                            <span class="price">R$ 31,00</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(4, 'X-Sheriff', 31.00)"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bebida 1 -->
+                <div class="menu-item" data-id="5" data-name="Coca-Cola Lata" data-price="6.00">
+                    <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=500&auto=format&fit=crop');"></div>
+                    <div class="item-details">
+                        <h3>Coca-Cola Lata</h3>
+                        <p class="ingredients">Lata de 350ml trincando de gelada para acompanhar seu bruto.</p>
+                        <div class="price-row">
+                            <span class="price">R$ 6,00</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(5, 'Coca-Cola Lata', 6.00)"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Acompanhamento -->
+                <div class="menu-item" data-id="6" data-name="Batata Rústica do Oeste" data-price="14.00">
+                    <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=500&auto=format&fit=crop');"></div>
+                    <div class="item-details">
+                        <h3>Batata Rústica do Oeste</h3>
+                        <p class="ingredients">Porção individual de batatas fritas com casca, temperadas com páprica, alecrim e sal grosso.</p>
+                        <div class="price-row">
+                            <span class="price">R$ 14,00</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(6, 'Batata Rústica do Oeste', 14.00)"><i class="fa-solid fa-cart-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CARRINHO & ENDEREÇO -->
+        <aside class="sidebar">
+            <div class="sidebar-card">
+                <h2><i class="fa-solid fa-shopping-cart"></i> Seu Pedido</h2>
+                
+                <div id="cart-items" class="cart-items">
+                    <p class="empty-cart-text">Seu carrinho está vazio. Adicione um lanche cowboy!</p>
+                </div>
+
+                <div class="cart-summary">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="cart-subtotal">R$ 0,00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Taxa de Entrega:</span>
+                        <span class="free-delivery">Grátis</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span id="cart-total">R$ 0,00</span>
+                    </div>
+                </div>
+
+                <!-- Dados de Entrega -->
+                <div class="delivery-form">
+                    <h3><i class="fa-solid fa-truck"></i> Endereço Completo</h3>
+                    
+                    <div class="input-group">
+                        <label for="client-name">Nome do Cliente*</label>
+                        <input type="text" id="client-name" placeholder="Seu nome e sobrenome" required>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group flex-3">
+                            <label for="address-street">Rua/Avenida*</label>
+                            <input type="text" id="address-street" placeholder="Nome da rua" required>
+                        </div>
+                        <div class="input-group flex-1">
+                            <label for="address-number">Nº*</label>
+                            <input type="text" id="address-number" placeholder="Ex: 123" required>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label for="address-neighborhood">Bairro*</label>
+                            <input type="text" id="address-neighborhood" placeholder="Nome do bairro" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="address-complement">Complemento</label>
+                            <input type="text" id="address-complement" placeholder="Apto, bloco, casa de trás">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="address-reference">Ponto de Referência</label>
+                        <input type="text" id="address-reference" placeholder="Perto de onde?">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="payment-method">Forma de Pagamento*</label>
+                        <select id="payment-method" onchange="toggleTroco()">
+                            <option value="Pix">Pix</option>
+                            <option value="Cartão de Crédito">Cartão de Crédito</option>
+                            <option value="Cartão de Débito">Cartão de Débito</option>
+                            <option value="Dinheiro">Dinheiro</option>
+                        </select>
+                    </div>
+
+                    <div id="change-group" class="input-group hidden animate-fade">
+                        <label for="change-value">Precisa de troco para quanto?</label>
+                        <input type="text" id="change-value" placeholder="Ex: R$ 50,00">
+                    </div>
+                </div>
+
+                <button class="checkout-btn" onclick="sendOrder()"><i class="fa-solid fa-paper-plane"></i> Finalizar & Enviar p/ WhatsApp</button>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Cowboy Lanches. Todos os direitos reservados. Feito com paixão rústica.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
